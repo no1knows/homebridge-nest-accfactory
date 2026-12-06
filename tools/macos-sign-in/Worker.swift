@@ -109,12 +109,35 @@ struct ChallengeWorker {
             index[image] = position
         }
 
+        // Resolve each class's declaring image through the same boundary.
+        var recordImage = [String: String]()
+        for image in images {
+            guard let grouped = try reflect(metadata, ["op": "imageClasses", "name": image]) as? [String] else {
+                throw SignInFailure("Catalog dump lost a snapshotted image")
+            }
+            for name in grouped {
+                recordImage[name] = image
+            }
+        }
+        note("imageClasses resolved \(recordImage.count) of \(names.count)")
+
         var classes = [[Any]]()
         for name in names {
-            guard let record = try reflect(metadata, ["op": "class", "name": name]) as? [String: Any],
+            let row: Any?
+            do {
+                row = try reflect(metadata, ["op": "class", "name": name])
+            } catch {
+                // A bounded class record can be refused by the native boundary.
+                // Keep the class in the table, since the hashed tables succeeded.
+                note("refused \(name): \(error)")
+                classes.append([name, NSNull(), index[recordImage[name] ?? ""] ?? NSNull(), []])
+                continue
+            }
+            guard let record = row as? [String: Any],
                 let text = record["text"] as? String else {
                 note("no record for \(name)")
-                throw SignInFailure("Catalog dump lost a snapshotted class")
+                classes.append([name, NSNull(), index[recordImage[name] ?? ""] ?? NSNull(), []])
+                continue
             }
 
             // Method rows keep the implementing image, which can differ from the
