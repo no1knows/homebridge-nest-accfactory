@@ -306,6 +306,29 @@ export function loadOrCreateIdentity(storePath = null, { reset = false } = {}) {
   return identity;
 }
 
+// Google's OAuth errors carry the reason in the body; keep it, it is the only
+// signal that distinguishes a bad digest from a bad device identity.
+function errorDetailText(parsed) {
+  try {
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return '';
+    const code = typeof parsed.error === 'string' ? parsed.error : '';
+    const desc = typeof parsed.error_description === 'string' ? parsed.error_description : '';
+    if (!code && !desc) return '';
+    return ` [${[code, desc].filter(Boolean).join(': ')}]`;
+  } catch {
+    return '';
+  }
+}
+
+async function errorDetail(res) {
+  try {
+    const text = String(await res.text()).slice(0, 2048);
+    return errorDetailText(JSON.parse(text));
+  } catch {
+    return '';
+  }
+}
+
 export async function googlePost(endpoint, body, { userAgent, signal, fetchImpl = fetch } = {}) {
   if (![ADVICE_ENDPOINT, TOKEN_ENDPOINT].includes(endpoint)) {
     throw new SignInFailure('Invalid Google endpoint');
@@ -334,7 +357,7 @@ export async function googlePost(endpoint, body, { userAgent, signal, fetchImpl 
   }
 
   if (!res.ok) {
-    throw new SignInFailure(`Google rejected the request (HTTP ${res.status})`);
+    throw new SignInFailure(`Google rejected the request (HTTP ${res.status})${await errorDetail(res)}`);
   }
 
   const chunks = [];
@@ -354,7 +377,7 @@ export async function googlePost(endpoint, body, { userAgent, signal, fetchImpl 
     throw new SignInFailure('Google rejected the request');
   }
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) || parsed.error !== undefined) {
-    throw new SignInFailure('Google rejected the request');
+    throw new SignInFailure(`Google rejected the request${errorDetailText(parsed)}`);
   }
   return parsed;
 }

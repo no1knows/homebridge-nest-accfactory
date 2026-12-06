@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import zlib from 'node:zlib';
 
-export const CATALOG_SHA256 = 'cf175bb8bb11888791b587e1cbd29d4ecfc6c13a255c1eb443a2488fe9467d66';
+export const CATALOG_SHA256 = '43b895b1490ff6140c6266d291d508584ba24158a3382abc04b6156070b7a1fd';
 const MAX_COMPRESSED_BYTES = 64 * 1024 * 1024;
 const MAX_DECOMPRESSED_BYTES = 256 * 1024 * 1024;
 const MAX_QUERY_BYTES = 4096;
