@@ -112,14 +112,14 @@ struct ChallengeWorker {
             // declaring class's image.
             var methods = [[Any]]()
             for method in record["methods"] as? [[Any]] ?? [] {
-                let selector: Any = method[0] as? String ?? NSNull.null
-                let encoding: Any = method.count > 1 ? method[1] as? String ?? NSNull.null : NSNull.null
-                let image: Any = method.count > 2 ? index[method[2] as? String ?? ""] ?? NSNull.null : NSNull.null
+                let selector: Any = method[0] as? String ?? NSNull()
+                let encoding: Any = method.count > 1 ? method[1] as? String ?? NSNull() : NSNull()
+                let image: Any = method.count > 2 ? index[method[2] as? String ?? ""] ?? NSNull() : NSNull()
                 methods.append([selector, encoding, image])
             }
 
-            let declaring: Any = index[record["image"] as? String ?? ""] ?? NSNull.null
-            classes.append([text, record["superclass"] as? String ?? NSNull.null, declaring, methods])
+            let declaring: Any = index[record["image"] as? String ?? ""] ?? NSNull()
+            classes.append([text, record["superclass"] as? String ?? NSNull(), declaring, methods])
         }
 
         let catalog: [String: Any] = ["images": images, "classes": classes]
