@@ -26,6 +26,7 @@ Options:
   --manual           Skip OS custom URI handler; print URL and paste callback manually
   --no-open            Do not auto-launch system browser (prints sign-in URL instead)
   --no-safari-session  Set safari_authentication_session=false in authadvice request (default: true)
+  --scope <scope>      Override the token-exchange scope (default: OAuthLogin only)
   --safari-session     Explicitly keep safari_authentication_session=true (default)
   --catalog <path>     Optional path to a custom gzipped Obj-C metadata catalog (.json.gz)
   --reset-identity   Generate a fresh Device ID / Bundle ID pair
