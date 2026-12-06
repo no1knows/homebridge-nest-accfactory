@@ -30,6 +30,7 @@ Options:
   --safari-session     Explicitly keep safari_authentication_session=true (default)
   --catalog <path>     Optional path to a custom gzipped Obj-C metadata catalog (.json.gz)
   --reset-identity   Generate a fresh Device ID / Bundle ID pair
+  --debug            Print intermediate sign-in/callback URLs and exchange parameters
   --help             Show this help message`);
 }
 
@@ -96,6 +97,7 @@ async function main() {
       scope: { type: 'string' },
       catalog: { type: 'string' },
       'reset-identity': { type: 'boolean', default: false },
+      debug: { type: 'boolean', default: false },
     },
   });
 
@@ -121,6 +123,9 @@ async function main() {
   // only the first. Allow overriding it so that can be tested without a rebuild.
   if (values.scope) {
     process.env.NEST_XPLAT_EXCHANGE_SCOPE = values.scope;
+  }
+  if (values.debug) {
+    process.env.NEST_XPLAT_DEBUG = '1';
   }
 
   try {
@@ -157,10 +162,10 @@ async function main() {
     });
 
     console.log(`\nCallback received (${captured.source} mode). Exchanging authorization code for refresh token...`);
-    // The full callback URL, not just the code: the exchange may need a parameter
-    // that the code alone does not carry.
-    console.log(`  Callback URL: ${captured.callback}`);
-    console.log(`  Sign-in URL:  ${advice.url}`);
+    if (process.env.NEST_XPLAT_DEBUG === '1') {
+      console.log(`  Callback URL: ${captured.callback}`);
+      console.log(`  Sign-in URL:  ${advice.url}`);
+    }
     const result = await enrollment.exchange(captured.callback, advice, {
       allowUnwrap: true,
       signal: controller.signal,

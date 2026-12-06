@@ -713,10 +713,10 @@ export class Enrollment {
       clientId: this.client,
       allowUnwrap,
     });
-    // The code is the one value that arrives through the OS rather than the
-    // network; show it so a mangled callback is visible instead of an opaque 400.
-    console.log(`  Code sent: ${code}`);
-    console.log(`  Redirect sent: ${this.redirect}?login=code`);
+    if (process.env.NEST_XPLAT_DEBUG === '1') {
+      console.log(`  Code sent: ${code}`);
+      console.log(`  Redirect sent: ${this.redirect}?login=code`);
+    }
     return {
       client_id: this.mediator,
       code,
