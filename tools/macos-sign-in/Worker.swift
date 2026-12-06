@@ -47,7 +47,14 @@ struct ChallengeWorker {
         DispatchQueue.global().async {
             do {
                 if operation == "--dump" {
-                    try dumpCatalog(to: mode[1])
+                    do {
+                        try dumpCatalog(to: mode[1])
+                    } catch {
+                        // The worker's exit code is the parent's only signal; a CI
+                        // dump can report the reason on stderr without changing it.
+                        note("dump failed: \(error)")
+                        throw error
+                    }
                 } else if operation == "--check" {
                     try RuntimeEngine.check()
                     FileHandle.standardOutput.write(Data("OK".utf8))
@@ -96,6 +103,7 @@ struct ChallengeWorker {
         }
 
         // Keep native table order; classes stay grouped by their declaring image.
+        note("tables images=\(images.count) classes=\(names.count)")
         var index = [String: Int]()
         for (position, image) in images.enumerated() {
             index[image] = position
@@ -105,6 +113,7 @@ struct ChallengeWorker {
         for name in names {
             guard let record = try reflect(metadata, ["op": "class", "name": name]) as? [String: Any],
                 let text = record["text"] as? String else {
+                note("no record for \(name)")
                 throw SignInFailure("Catalog dump lost a snapshotted class")
             }
 
@@ -123,7 +132,14 @@ struct ChallengeWorker {
         }
 
         let catalog: [String: Any] = ["images": images, "classes": classes]
-        try JSONSerialization.data(withJSONObject: catalog).write(to: URL(fileURLWithPath: path))
+        let data = try JSONSerialization.data(withJSONObject: catalog)
+        note("wrote bytes=\(data.count) classes=\(classes.count)")
+        try data.write(to: URL(fileURLWithPath: path))
+    }
+
+    // Diagnostic channel for direct CI invocation; stdout stays the result channel.
+    static func note(_ text: String) {
+        FileHandle.standardError.write(Data("catalog-dump \(text)\n".utf8))
     }
 
     // Drive the Objective-C boundary with serialized requests; responses are JSON text.
