@@ -287,6 +287,11 @@ export async function openSystemBrowser(url) {
       const args = [
         `--user-data-dir=${profileDir}`,
         `--user-agent=${SAFARIVC_COMPAT_USER_AGENT}`,
+        // --user-agent rewrites only the legacy string; Chrome keeps sending
+        // low-entropy client hints naming the real browser and platform, so the
+        // wire would claim "macOS Chrome 133" beside "Windows Chrome 158".
+        // Safari sends no client hints at all, which is what this flow expects.
+        '--disable-features=UserAgentClientHint',
         '--no-first-run',
         '--no-default-browser-check',
         '--new-window',
