@@ -4,6 +4,15 @@ Zero-dependency **Node.js 22+** cross-platform port of `tools/macos-sign-in` fro
 
 Runs Google's iOSGuard enrollment challenge inside an isolated V8 `worker_threads` + `vm` sandbox, launches your **real system browser** (preserving Passkeys and avoiding headless browser blocks), captures the `com.google.sso.<client>:/authCallback` redirect via a temporary per-user OS URI handler (with manual copy-paste fallback), and prints the **Refresh token** and **Device ID** needed for `homebridge-nest-accfactory`'s **Google Home** account setup.
 
+> **Important: the sign-in must happen in a cookieless session.** A normal signed-in
+> browser session will complete the whole flow - challenge accepted, sign-in page
+> renders, 2FA passes, code delivered clean - and then the token exchange fails with
+> `invalid_grant`. Starting from a clean session makes the same flow succeed. The
+> script's own isolated browser profile satisfies this; if you open the sign-in URL in
+> your own browser instead, use a **private window**. This mirrors
+> `prefersEphemeralWebBrowserSession = true` on the macOS tool, which is why the macOS
+> path works and a normal signed-in browser session does not.
+
 ---
 
 ## Requirements
@@ -28,7 +37,7 @@ Runs Google's iOSGuard enrollment challenge inside an isolated V8 `worker_thread
    ```powershell
    node .\nest-sign-in.mjs
    ```
-   - The script automatically registers a temporary per-user URI handler under `HKCU\Software\Classes\com.google.sso....` (no Administrator / UAC prompt required) and launches an isolated Chrome/Edge window with a macOS `User-Agent` (required because Google's `/embedded/setup/v2/safarivc` endpoint returns `HTTP 400` if opened with a Windows/Linux `User-Agent`).
+   - The script automatically registers a temporary per-user URI handler under `HKCU\Software\Classes\com.google.sso....` (no Administrator / UAC prompt required) and launches an isolated Chrome/Edge window with a macOS `User-Agent` (required because Google's `/embedded/setup/v2/safarivc` endpoint returns `HTTP 400` if opened with a Windows/Linux `User-Agent`). The isolated profile is also what makes the exchange succeed - see the cookieless-session note at the top of this file.
    - Sign in with your Google account (password / 2FA / passkey).
    - When the browser prompts **"Open URL:Nest Sign-In Callback?"** (or **"Open"**), click **Open**.
    - The terminal immediately removes the temporary Registry key, closes and deletes the temporary browser profile, exchanges the OAuth code for your persistent token, and prints:
