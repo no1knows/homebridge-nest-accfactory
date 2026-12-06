@@ -1,0 +1,11 @@
+ProductName:		macOS
+ProductVersion:		15.8.2
+BuildVersion:		24H232
+arm64
+Xcode 16.4
+Build version 16F6
+14087c713042b806e0ad66f1334d20f854e716734b36ab04f979cb04769734f6  /Users/runner/work/_temp/DerivedData/Build/Products/Release-maccatalyst/SignIn.app/Contents/MacOS/SignIn
+catalog_images=610
+catalog_classes=61003
+catalog_methods=1005403
+catalog_bytes=7057069

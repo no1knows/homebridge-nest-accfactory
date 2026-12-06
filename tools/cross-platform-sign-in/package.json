@@ -1,0 +1,18 @@
+{
+  "name": "nest-sign-in-xplat",
+  "version": "0.1.0",
+  "description": "Cross-platform (Windows / Linux / macOS) Node.js Google Home SSO sign-in helper for homebridge-nest-accfactory",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "nest-sign-in": "./nest-sign-in.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node ./nest-sign-in.mjs",
+    "check": "node ./nest-sign-in.mjs --check",
+    "test": "node --test ./test/sign-in.test.mjs"
+  }
+}
