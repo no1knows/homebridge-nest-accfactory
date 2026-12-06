@@ -8,6 +8,7 @@
 // - Report local framework readiness and version
 // - Validate bounded challenge input received through the parent-owned pipe
 // - Execute one challenge off the main thread and return its primitive result
+// - Dump the complete live catalog for cross-platform reference snapshots
 // Code version 2026.11.29
 
 // Define Apple frameworks
@@ -20,9 +21,12 @@ import Darwin
 @main
 struct ChallengeWorker {
     // Only the native command invokes these modes; stdout is the result channel.
+    // --dump is the one mode invoked directly (by CI) and takes an output path.
     static func main() {
-        let mode = CommandLine.arguments.dropFirst()
-        guard mode.count == 1, ["--check", "--version", "--run"].contains(mode.first!) else {
+        let mode = Array(CommandLine.arguments.dropFirst())
+        let operation = mode.first ?? ""
+        let single = mode.count == 1 && ["--check", "--version", "--run"].contains(operation)
+        guard single || (mode.count == 2 && operation == "--dump") else {
             exit(64)
         }
 
@@ -33,7 +37,7 @@ struct ChallengeWorker {
             exit(1)
         }
 
-        if mode.first == "--version" {
+        if operation == "--version" {
             FileHandle.standardOutput.write(Data(UIDevice.current.systemVersion.utf8))
             exit(0)
         }
@@ -42,7 +46,9 @@ struct ChallengeWorker {
         // run off the main thread. dispatchMain keeps the process alive until exit.
         DispatchQueue.global().async {
             do {
-                if mode.first == "--check" {
+                if operation == "--dump" {
+                    try dumpCatalog(to: mode[1])
+                } else if operation == "--check" {
                     try RuntimeEngine.check()
                     FileHandle.standardOutput.write(Data("OK".utf8))
                 } else {
@@ -78,5 +84,51 @@ struct ChallengeWorker {
             }
         }
         dispatchMain()
+    }
+
+    // Emit the complete live catalog through the same read-only boundary the
+    // challenge uses, so the snapshot matches a genuine execution's runtime view.
+    static func dumpCatalog(to path: String) throws {
+        let metadata = try RuntimeMetadata()
+        guard let tables = try reflect(metadata, ["op": "tables"]) as? [String: [String]],
+            let images = tables["images"], let names = tables["classes"] else {
+            throw SignInFailure("Catalog dump requires the class and image tables")
+        }
+
+        // Keep native table order; classes stay grouped by their declaring image.
+        var index = [String: Int]()
+        for (position, image) in images.enumerated() {
+            index[image] = position
+        }
+
+        var classes = [[Any]]()
+        for name in names {
+            guard let record = try reflect(metadata, ["op": "class", "name": name]) as? [String: Any],
+                let text = record["text"] as? String else {
+                throw SignInFailure("Catalog dump lost a snapshotted class")
+            }
+
+            // Method rows keep the implementing image, which can differ from the
+            // declaring class's image.
+            var methods = [[Any]]()
+            for method in record["methods"] as? [[Any]] ?? [] {
+                let selector: Any = method[0] as? String ?? NSNull.null
+                let encoding: Any = method.count > 1 ? method[1] as? String ?? NSNull.null : NSNull.null
+                let image: Any = method.count > 2 ? index[method[2] as? String ?? ""] ?? NSNull.null : NSNull.null
+                methods.append([selector, encoding, image])
+            }
+
+            let declaring: Any = index[record["image"] as? String ?? ""] ?? NSNull.null
+            classes.append([text, record["superclass"] as? String ?? NSNull.null, declaring, methods])
+        }
+
+        let catalog: [String: Any] = ["images": images, "classes": classes]
+        try JSONSerialization.data(withJSONObject: catalog).write(to: URL(fileURLWithPath: path))
+    }
+
+    // Drive the Objective-C boundary with serialized requests; responses are JSON text.
+    static func reflect(_ metadata: RuntimeMetadata, _ request: [String: String]) throws -> Any? {
+        let text = String(data: try JSONSerialization.data(withJSONObject: request), encoding: .utf8)!
+        return try JSONSerialization.jsonObject(with: Data(try metadata.query(text).utf8))
     }
 }

@@ -1,0 +1,85 @@
+name: Capture Objective-C runtime catalog
+
+# Cross-platform sign-in needs a reference snapshot of the live Objective-C
+# runtime, because Windows and Linux have none. The snapshot must come from the
+# real Catalyst worker so its framework view matches a genuine challenge run.
+# This job never contacts Google; it only reports what the runtime exposes.
+on:
+  workflow_dispatch:
+    inputs:
+      runners:
+        description: 'Runner labels to capture from (JSON array)'
+        required: false
+        default: '["macos-15"]'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: capture-catalog-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  capture:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: ${{ fromJSON(github.event.inputs.runners || '["macos-15"]') }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Record reference machine
+        run: |
+          sw_vers | tee "$RUNNER_TEMP/machine.txt"
+          uname -m | tee -a "$RUNNER_TEMP/machine.txt"
+          xcodebuild -version | tee -a "$RUNNER_TEMP/machine.txt"
+
+      - name: Build Catalyst worker
+        run: |
+          xcrun xcodebuild -project tools/macos-sign-in/NestSignIn.xcodeproj -scheme SignIn \
+            -configuration Release -destination 'generic/platform=macOS,variant=Mac Catalyst' \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" CODE_SIGNING_ALLOWED=NO build
+
+      - name: Sign and verify runtime readiness
+        run: |
+          app="$RUNNER_TEMP/DerivedData/Build/Products/Release-maccatalyst/SignIn.app"
+          codesign --force --sign - --entitlements tools/macos-sign-in/entitlements.plist "$app"
+          codesign --verify --strict "$app"
+          "$app/Contents/MacOS/SignIn" --check
+          printf '%s\n' "$(shasum -a 256 "$app/Contents/MacOS/SignIn")" | tee -a "$RUNNER_TEMP/machine.txt"
+
+      - name: Dump live catalog
+        run: |
+          app="$RUNNER_TEMP/DerivedData/Build/Products/Release-maccatalyst/SignIn.app"
+          "$app/Contents/MacOS/SignIn" --dump "$RUNNER_TEMP/catalog.json"
+          gzip -9 -n "$RUNNER_TEMP/catalog.json"
+
+      - name: Summarize catalog
+        run: |
+          python3 - <<'PY' | tee -a "$RUNNER_TEMP/machine.txt"
+          import gzip, json, os
+          path = os.path.join(os.environ['RUNNER_TEMP'], 'catalog.json.gz')
+          with gzip.open(path) as handle:
+              catalog = json.load(handle)
+          images = catalog['images']
+          classes = catalog['classes']
+          methods = sum(len(entry[3]) for entry in classes)
+          print(f'catalog_images={len(images)}')
+          print(f'catalog_classes={len(classes)}')
+          print(f'catalog_methods={methods}')
+          print(f'catalog_bytes={os.path.getsize(path)}')
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: objc-catalog-${{ matrix.runner }}
+          path: |
+            ${{ runner.temp }}/catalog.json.gz
+            ${{ runner.temp }}/machine.txt
+          if-no-files-found: error
