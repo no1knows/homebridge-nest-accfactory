@@ -346,6 +346,11 @@ export async function googlePost(endpoint, body, { userAgent, signal, fetchImpl 
         'Content-Type': 'application/json',
         'User-Agent': userAgent,
         'Accept-Language': 'en-US,en;q=0.9',
+        // Test the session-association hypothesis: on a Mac,
+        // ASWebAuthenticationSession owns the ephemeral browser session that
+        // Google bound the code to, so the app can present its cookies. This
+        // port cannot, so allow the browser's Cookie header to be replayed.
+        ...(process.env.NEST_XPLAT_COOKIE ? { Cookie: process.env.NEST_XPLAT_COOKIE } : {}),
       },
       body: JSON.stringify(body),
     });
