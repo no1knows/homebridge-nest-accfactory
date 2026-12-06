@@ -157,6 +157,10 @@ async function main() {
     });
 
     console.log(`\nCallback received (${captured.source} mode). Exchanging authorization code for refresh token...`);
+    // The full callback URL, not just the code: the exchange may need a parameter
+    // that the code alone does not carry.
+    console.log(`  Callback URL: ${captured.callback}`);
+    console.log(`  Sign-in URL:  ${advice.url}`);
     const result = await enrollment.exchange(captured.callback, advice, {
       allowUnwrap: true,
       signal: controller.signal,
