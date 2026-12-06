@@ -92,6 +92,7 @@ async function main() {
       'no-open': { type: 'boolean', default: false },
       'safari-session': { type: 'boolean', default: true },
       'no-safari-session': { type: 'boolean', default: false },
+      scope: { type: 'string' },
       catalog: { type: 'string' },
       'reset-identity': { type: 'boolean', default: false },
     },
@@ -115,6 +116,11 @@ async function main() {
   process.once('SIGTERM', onSigInt);
 
   const useSafariSession = values['no-safari-session'] ? false : values['safari-session'];
+  // The browser flow is authorised with two scopes; the exchange has always sent
+  // only the first. Allow overriding it so that can be tested without a rebuild.
+  if (values.scope) {
+    process.env.NEST_XPLAT_EXCHANGE_SCOPE = values.scope;
+  }
 
   try {
     if (values['live-check']) {

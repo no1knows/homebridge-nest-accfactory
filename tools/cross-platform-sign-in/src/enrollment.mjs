@@ -718,7 +718,7 @@ export class Enrollment {
       code_verifier: advice.verifier,
       redirect_uri: `${this.redirect}?login=code`,
       grant_type: 'authorization_code',
-      scope: 'https://www.google.com/accounts/OAuthLogin',
+      scope: process.env.NEST_XPLAT_EXCHANGE_SCOPE || 'https://www.google.com/accounts/OAuthLogin',
     };
   }
 
