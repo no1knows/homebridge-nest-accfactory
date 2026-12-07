@@ -1,0 +1,5094 @@
+{
+  "diagnostic": "heatlink-preferences-v1",
+  "node": "v26.14.0",
+  "pageCode": 18,
+  "thermostats": [
+    {
+      "device": "device-1",
+      "home": "home-2",
+      "serial": "serial-3",
+      "model": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.4",
+      "thermostatStatus": {
+        "status": "captured",
+        "response": {
+          "field2Proto": {
+            "opaque": true,
+            "byteLength": 16
+          },
+          "thermostatStatus": {
+            "ambientTemperatureC": {
+              "value": 18.769989013671875
+            },
+            "heatSetpointC": {
+              "value": 14.170547485351562
+            },
+            "mode": 1,
+            "availableModes": [
+              1,
+              5,
+              4
+            ],
+            "temperatureScale": 1,
+            "modeIcon": 5,
+            "displayInfo": {
+              "headerMessage": {
+                "present": true,
+                "redacted": true
+              },
+              "deviceStatus": 25,
+              "energyCaptionsProto": [
+                {
+                  "opaque": true,
+                  "byteLength": 40
+                }
+              ]
+            },
+            "ambientHumidityPercent": {
+              "value": 59.29998779296875
+            },
+            "deviceId": "device-1",
+            "leafThreshold": {
+              "heatSetpointC": {
+                "value": 16.669998168945312
+              },
+              "coolSetpointC": {
+                "value": 28.879989624023438
+              }
+            },
+            "supportsEnergyHistory": true,
+            "ecoSetpoints": {
+              "heatSetpointC": {
+                "value": 9
+              },
+              "coolSetpointC": {
+                "value": -9999
+              }
+            },
+            "maxHoldDuration": {
+              "seconds": "604800"
+            },
+            "supportsSetPointSchedule": true,
+            "targetTemperatureSetPointType": 1
+          }
+        }
+      },
+      "page": {
+        "itemId": 370,
+        "hasName": true,
+        "hasAppLink": false,
+        "subtitle": [
+          {
+            "recognised": false,
+            "present": true
+          }
+        ],
+        "subitems": [
+          {
+            "itemId": 2297,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 833,
+            "hasName": true,
+            "hasAppLink": true
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subtitle": [
+                  {
+                    "recognised": false,
+                    "present": true
+                  }
+                ],
+                "subitems": [
+                  {
+                    "itemId": 404,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": true,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 2115,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 303,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 408,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 400,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 219,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 218,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 276,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 275,
+                        "hasName": true,
+                        "hasAppLink": false
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 434,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 1170,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 288,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": false
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 729,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 786,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 932,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 787,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 788,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 790,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 791,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 792,
+                    "hasName": true,
+                    "hasAppLink": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 415,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 570,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 729,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "itemId": 786,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 932,
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 787,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 788,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 790,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 791,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 792,
+                            "hasName": true,
+                            "hasAppLink": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 373,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 413,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 411,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 109,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 110,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 111,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 112,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 336,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 582,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ],
+                        "subitems": [
+                          {
+                            "itemId": 871,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "itemId": 872,
+                                "hasName": false,
+                                "hasAppLink": false,
+                                "subitems": [
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 1701,
+                    "hasName": false,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 86,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 1175,
+                        "hasName": true,
+                        "hasAppLink": true
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 238,
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.4"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-3"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "6.5-15"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "connection",
+                            "present": true,
+                            "value": "Wired"
+                          },
+                          {
+                            "label": "model",
+                            "present": false
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": false
+                          },
+                          {
+                            "label": "software version",
+                            "present": false
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 171,
+            "hasName": true,
+            "hasAppLink": false
+          }
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "device": "device-4",
+      "home": "home-2",
+      "serial": "serial-5",
+      "model": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7",
+      "thermostatStatus": {
+        "status": "captured",
+        "response": {
+          "field2Proto": {
+            "opaque": true,
+            "byteLength": 16
+          },
+          "thermostatStatus": {
+            "ambientTemperatureC": {
+              "value": 19.25
+            },
+            "mode": 4,
+            "availableModes": [
+              1,
+              5,
+              4
+            ],
+            "temperatureScale": 1,
+            "modeIcon": 5,
+            "displayInfo": {
+              "headerMessage": {
+                "present": true,
+                "redacted": true
+              },
+              "deviceStatus": 25,
+              "energyCaptionsProto": [
+                {
+                  "opaque": true,
+                  "byteLength": 65
+                }
+              ]
+            },
+            "ambientHumidityPercent": {
+              "value": 54.399993896484375
+            },
+            "deviceId": "device-4",
+            "leafThreshold": {
+              "heatSetpointC": {
+                "value": 18.889999389648438
+              },
+              "coolSetpointC": {
+                "value": 25.54998779296875
+              }
+            },
+            "supportsEnergyHistory": true,
+            "ecoSetpoints": {
+              "heatSetpointC": {
+                "value": 9
+              },
+              "coolSetpointC": {
+                "value": -9999
+              }
+            },
+            "maxHoldDuration": {
+              "seconds": "604800"
+            },
+            "supportsSetPointSchedule": true,
+            "targetTemperatureSetPointType": 1
+          }
+        }
+      },
+      "page": {
+        "itemId": 370,
+        "hasName": true,
+        "hasAppLink": false,
+        "subtitle": [
+          {
+            "recognised": false,
+            "present": true
+          }
+        ],
+        "subitems": [
+          {
+            "itemId": 2297,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 833,
+            "hasName": true,
+            "hasAppLink": true
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subtitle": [
+                  {
+                    "recognised": false,
+                    "present": true
+                  }
+                ],
+                "subitems": [
+                  {
+                    "itemId": 404,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": true,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 2115,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 303,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 408,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 400,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 219,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 218,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 276,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 275,
+                        "hasName": true,
+                        "hasAppLink": false
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 434,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 1170,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 288,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": false
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 729,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 786,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 932,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 787,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 788,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 790,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 791,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 792,
+                    "hasName": true,
+                    "hasAppLink": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 415,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 570,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 729,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "itemId": 786,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 932,
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 787,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 788,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 790,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 791,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 792,
+                            "hasName": true,
+                            "hasAppLink": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 373,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 413,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 411,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 109,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 110,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 111,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 112,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 336,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 582,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ],
+                        "subitems": [
+                          {
+                            "itemId": 871,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "itemId": 872,
+                                "hasName": false,
+                                "hasAppLink": false,
+                                "subitems": [
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 1701,
+                    "hasName": false,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 86,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 1175,
+                        "hasName": true,
+                        "hasAppLink": true
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 238,
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-5"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "6.5-14"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "connection",
+                            "present": true,
+                            "value": "Wired and wireless"
+                          },
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "Amber-2.5"
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-6"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "2.1.2-1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 171,
+            "hasName": true,
+            "hasAppLink": false
+          }
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "device": "device-7",
+      "home": "home-2",
+      "serial": "serial-8",
+      "model": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7",
+      "thermostatStatus": {
+        "status": "captured",
+        "response": {
+          "field2Proto": {
+            "opaque": true,
+            "byteLength": 16
+          },
+          "thermostatStatus": {
+            "ambientTemperatureC": {
+              "value": 19.669998168945312
+            },
+            "heatSetpointC": {
+              "value": 19.162796020507812
+            },
+            "mode": 1,
+            "availableModes": [
+              1,
+              5,
+              4
+            ],
+            "temperatureScale": 1,
+            "displayInfo": {
+              "headerMessage": {
+                "present": true,
+                "redacted": true
+              },
+              "deviceStatus": 25,
+              "energyCaptionsProto": [
+                {
+                  "opaque": true,
+                  "byteLength": 39
+                }
+              ]
+            },
+            "ambientHumidityPercent": {
+              "value": 55.29998779296875
+            },
+            "deviceId": "device-7",
+            "leafThreshold": {
+              "heatSetpointC": {
+                "value": 18.05279541015625
+              },
+              "coolSetpointC": {
+                "value": 28.879989624023438
+              }
+            },
+            "supportsEnergyHistory": true,
+            "ecoSetpoints": {
+              "heatSetpointC": {
+                "value": 9
+              },
+              "coolSetpointC": {
+                "value": -9999
+              }
+            },
+            "maxHoldDuration": {
+              "seconds": "604800"
+            },
+            "supportsSetPointSchedule": true,
+            "targetTemperatureSetPointType": 1
+          }
+        }
+      },
+      "page": {
+        "itemId": 370,
+        "hasName": true,
+        "hasAppLink": false,
+        "subtitle": [
+          {
+            "recognised": false,
+            "present": true
+          }
+        ],
+        "subitems": [
+          {
+            "itemId": 2297,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 833,
+            "hasName": true,
+            "hasAppLink": true
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subtitle": [
+                  {
+                    "recognised": false,
+                    "present": true
+                  }
+                ],
+                "subitems": [
+                  {
+                    "itemId": 404,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": true,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 2115,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 303,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 408,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 400,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 219,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 218,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 276,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 275,
+                        "hasName": true,
+                        "hasAppLink": false
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 434,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 1170,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 288,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": false
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 729,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 786,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 932,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 787,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 788,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 790,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 791,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 792,
+                    "hasName": true,
+                    "hasAppLink": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 415,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 570,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 729,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "itemId": 786,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 932,
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 787,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 788,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 790,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 791,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 792,
+                            "hasName": true,
+                            "hasAppLink": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 373,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 413,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 411,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 109,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 110,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 111,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 112,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 336,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 582,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ],
+                        "subitems": [
+                          {
+                            "itemId": 871,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "itemId": 872,
+                                "hasName": false,
+                                "hasAppLink": false,
+                                "subitems": [
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 1701,
+                    "hasName": false,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 86,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 1175,
+                        "hasName": true,
+                        "hasAppLink": true
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 238,
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-8"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "6.5-15"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "connection",
+                            "present": true,
+                            "value": "Wired"
+                          },
+                          {
+                            "label": "model",
+                            "present": false
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": false
+                          },
+                          {
+                            "label": "software version",
+                            "present": false
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 171,
+            "hasName": true,
+            "hasAppLink": false
+          }
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "device": "device-9",
+      "home": "home-2",
+      "serial": "serial-10",
+      "model": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.6",
+      "thermostatStatus": {
+        "status": "captured",
+        "response": {
+          "field2Proto": {
+            "opaque": true,
+            "byteLength": 16
+          },
+          "thermostatStatus": {
+            "ambientTemperatureC": {
+              "value": 20.239990234375
+            },
+            "mode": 4,
+            "availableModes": [
+              1,
+              5,
+              4
+            ],
+            "temperatureScale": 1,
+            "modeIcon": 5,
+            "displayInfo": {
+              "headerMessage": {
+                "present": true,
+                "redacted": true
+              },
+              "deviceStatus": 25,
+              "energyCaptionsProto": [
+                {
+                  "opaque": true,
+                  "byteLength": 65
+                }
+              ]
+            },
+            "ambientHumidityPercent": {
+              "value": 56.399993896484375
+            },
+            "deviceId": "device-9",
+            "leafThreshold": {
+              "heatSetpointC": {
+                "value": 18.889999389648438
+              },
+              "coolSetpointC": {
+                "value": 25.54998779296875
+              }
+            },
+            "supportsEnergyHistory": true,
+            "ecoSetpoints": {
+              "heatSetpointC": {
+                "value": 9
+              },
+              "coolSetpointC": {
+                "value": -9999
+              }
+            },
+            "maxHoldDuration": {
+              "seconds": "604800"
+            },
+            "supportsSetPointSchedule": true,
+            "targetTemperatureSetPointType": 1
+          }
+        }
+      },
+      "page": {
+        "itemId": 370,
+        "hasName": true,
+        "hasAppLink": false,
+        "subtitle": [
+          {
+            "recognised": false,
+            "present": true
+          }
+        ],
+        "subitems": [
+          {
+            "itemId": 2297,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 833,
+            "hasName": true,
+            "hasAppLink": true
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subtitle": [
+                  {
+                    "recognised": false,
+                    "present": true
+                  }
+                ],
+                "subitems": [
+                  {
+                    "itemId": 404,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": true,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 2115,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 303,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 408,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 400,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 219,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 218,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 276,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 275,
+                        "hasName": true,
+                        "hasAppLink": false
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 434,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 1170,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 288,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": false
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 729,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 786,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 932,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 787,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 788,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 790,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 791,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 792,
+                    "hasName": true,
+                    "hasAppLink": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 415,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 570,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 729,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "itemId": 786,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 932,
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 787,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 788,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 790,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 791,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 792,
+                            "hasName": true,
+                            "hasAppLink": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 373,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 413,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 411,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 109,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 110,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 111,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 112,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 336,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 582,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ],
+                        "subitems": [
+                          {
+                            "itemId": 871,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "itemId": 872,
+                                "hasName": false,
+                                "hasAppLink": false,
+                                "subitems": [
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 1701,
+                    "hasName": false,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 86,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 1175,
+                        "hasName": true,
+                        "hasAppLink": true
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 238,
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.6"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-10"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "6.5-14"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "connection",
+                            "present": true,
+                            "value": "Wired"
+                          },
+                          {
+                            "label": "model",
+                            "present": false
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": false
+                          },
+                          {
+                            "label": "software version",
+                            "present": false
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 171,
+            "hasName": true,
+            "hasAppLink": false
+          }
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "device": "device-11",
+      "home": "home-2",
+      "serial": "serial-12",
+      "model": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7",
+      "thermostatStatus": {
+        "status": "captured",
+        "response": {
+          "field2Proto": {
+            "opaque": true,
+            "byteLength": 16
+          },
+          "thermostatStatus": {
+            "ambientTemperatureC": {
+              "value": 19.759994506835938
+            },
+            "mode": 4,
+            "availableModes": [
+              1,
+              5,
+              4
+            ],
+            "temperatureScale": 1,
+            "modeIcon": 5,
+            "displayInfo": {
+              "headerMessage": {
+                "present": true,
+                "redacted": true
+              },
+              "deviceStatus": 25,
+              "energyCaptionsProto": [
+                {
+                  "opaque": true,
+                  "byteLength": 65
+                }
+              ]
+            },
+            "ambientHumidityPercent": {
+              "value": 55.399993896484375
+            },
+            "deviceId": "device-11",
+            "leafThreshold": {
+              "heatSetpointC": {
+                "value": 18.889999389648438
+              },
+              "coolSetpointC": {
+                "value": 25.54998779296875
+              }
+            },
+            "supportsEnergyHistory": true,
+            "ecoSetpoints": {
+              "heatSetpointC": {
+                "value": 9
+              },
+              "coolSetpointC": {
+                "value": -9999
+              }
+            },
+            "maxHoldDuration": {
+              "seconds": "604800"
+            },
+            "supportsSetPointSchedule": true,
+            "targetTemperatureSetPointType": 1
+          }
+        }
+      },
+      "page": {
+        "itemId": 370,
+        "hasName": true,
+        "hasAppLink": false,
+        "subtitle": [
+          {
+            "recognised": false,
+            "present": true
+          }
+        ],
+        "subitems": [
+          {
+            "itemId": 2297,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 833,
+            "hasName": true,
+            "hasAppLink": true
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subtitle": [
+                  {
+                    "recognised": false,
+                    "present": true
+                  }
+                ],
+                "subitems": [
+                  {
+                    "itemId": 404,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": true,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 2115,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 303,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 408,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 400,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 219,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 218,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 276,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 275,
+                        "hasName": true,
+                        "hasAppLink": false
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 434,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 1170,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 288,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": false
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 729,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 786,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 932,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 787,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 788,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 790,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 791,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 792,
+                    "hasName": true,
+                    "hasAppLink": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 415,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 570,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 729,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "itemId": 786,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 932,
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 787,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 788,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 790,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 791,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 792,
+                            "hasName": true,
+                            "hasAppLink": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 373,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 413,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 411,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 109,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 110,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 111,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 112,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 336,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 582,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ],
+                        "subitems": [
+                          {
+                            "itemId": 871,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "itemId": 872,
+                                "hasName": false,
+                                "hasAppLink": false,
+                                "subitems": [
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 1701,
+                    "hasName": false,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 86,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 1175,
+                        "hasName": true,
+                        "hasAppLink": true
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 238,
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-12"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "6.5-14"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "connection",
+                            "present": true,
+                            "value": "Wired and wireless"
+                          },
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "Amber-2.5"
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-13"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "2.1.2-1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 171,
+            "hasName": true,
+            "hasAppLink": false
+          }
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "device": "device-14",
+      "home": "home-2",
+      "serial": "serial-15",
+      "model": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7",
+      "thermostatStatus": {
+        "status": "captured",
+        "response": {
+          "field2Proto": {
+            "opaque": true,
+            "byteLength": 15
+          },
+          "thermostatStatus": {
+            "ambientTemperatureC": {
+              "value": 19.67999267578125
+            },
+            "mode": 4,
+            "availableModes": [
+              1,
+              5,
+              4
+            ],
+            "temperatureScale": 1,
+            "modeIcon": 5,
+            "displayInfo": {
+              "headerMessage": {
+                "present": true,
+                "redacted": true
+              },
+              "deviceStatus": 25,
+              "energyCaptionsProto": [
+                {
+                  "opaque": true,
+                  "byteLength": 65
+                }
+              ]
+            },
+            "ambientHumidityPercent": {
+              "value": 57.29998779296875
+            },
+            "deviceId": "device-14",
+            "leafThreshold": {
+              "heatSetpointC": {
+                "value": 18.889999389648438
+              },
+              "coolSetpointC": {
+                "value": 25.54998779296875
+              }
+            },
+            "supportsEnergyHistory": true,
+            "ecoSetpoints": {
+              "heatSetpointC": {
+                "value": 9
+              },
+              "coolSetpointC": {
+                "value": -9999
+              }
+            },
+            "maxHoldDuration": {
+              "seconds": "604800"
+            },
+            "supportsSetPointSchedule": true,
+            "hotWater": {
+              "hotWaterState": 3,
+              "nextTransitionTime": {
+                "seconds": "1796702400"
+              },
+              "boostTimerEnd": {}
+            },
+            "targetTemperatureSetPointType": 1
+          }
+        }
+      },
+      "page": {
+        "itemId": 370,
+        "hasName": true,
+        "hasAppLink": false,
+        "subtitle": [
+          {
+            "recognised": false,
+            "present": true
+          }
+        ],
+        "subitems": [
+          {
+            "itemId": 2297,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 833,
+            "hasName": true,
+            "hasAppLink": true
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subtitle": [
+                  {
+                    "recognised": false,
+                    "present": true
+                  }
+                ],
+                "subitems": [
+                  {
+                    "itemId": 404,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": true,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 2115,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 303,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 408,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 400,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 219,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 218,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 276,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 275,
+                        "hasName": true,
+                        "hasAppLink": false
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              },
+                              {
+                                "hasName": true,
+                                "hasAppLink": false
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 434,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 1170,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 288,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": false
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      },
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 729,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 786,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 932,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 787,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 788,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 790,
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 791,
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 792,
+                    "hasName": true,
+                    "hasAppLink": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 2354,
+            "hasName": true,
+            "hasAppLink": false
+          },
+          {
+            "itemId": 415,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 570,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ],
+                    "subitems": [
+                      {
+                        "itemId": 729,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subitems": [
+                          {
+                            "itemId": 786,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 932,
+                            "hasName": false,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 787,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 788,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 790,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subtitle": [
+                              {
+                                "recognised": false,
+                                "present": true
+                              }
+                            ]
+                          },
+                          {
+                            "itemId": 791,
+                            "hasName": true,
+                            "hasAppLink": false
+                          },
+                          {
+                            "itemId": 792,
+                            "hasName": true,
+                            "hasAppLink": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false
+                  },
+                  {
+                    "hasName": true,
+                    "hasAppLink": false,
+                    "subtitle": [
+                      {
+                        "recognised": false,
+                        "present": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 373,
+            "hasName": true,
+            "hasAppLink": true,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ]
+          },
+          {
+            "itemId": 413,
+            "hasName": true,
+            "hasAppLink": false,
+            "subtitle": [
+              {
+                "recognised": false,
+                "present": true
+              }
+            ],
+            "subitems": [
+              {
+                "itemId": 411,
+                "hasName": true,
+                "hasAppLink": false,
+                "subitems": [
+                  {
+                    "itemId": 109,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 110,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 111,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 112,
+                        "hasName": true,
+                        "hasAppLink": true,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "itemId": 336,
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 582,
+                        "hasName": true,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ],
+                        "subitems": [
+                          {
+                            "itemId": 871,
+                            "hasName": true,
+                            "hasAppLink": false,
+                            "subitems": [
+                              {
+                                "itemId": 872,
+                                "hasName": false,
+                                "hasAppLink": false,
+                                "subitems": [
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  },
+                                  {
+                                    "itemId": 873,
+                                    "hasName": true,
+                                    "hasAppLink": false
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "itemId": 1701,
+                    "hasName": false,
+                    "hasAppLink": false
+                  },
+                  {
+                    "itemId": 86,
+                    "hasName": false,
+                    "hasAppLink": false,
+                    "subitems": [
+                      {
+                        "itemId": 1175,
+                        "hasName": true,
+                        "hasAppLink": true
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "itemId": 238,
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "model",
+                            "present": true,
+                            "value": "NEST_THERMOSTAT_3_DISPLAY_WITH_HEAT_LINK.7"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": true,
+                            "value": "serial-15"
+                          },
+                          {
+                            "label": "software version",
+                            "present": true,
+                            "value": "6.5-15"
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          },
+                          {
+                            "recognised": false,
+                            "present": true
+                          }
+                        ]
+                      },
+                      {
+                        "hasName": true,
+                        "hasAppLink": false
+                      },
+                      {
+                        "hasName": false,
+                        "hasAppLink": false,
+                        "subtitle": [
+                          {
+                            "label": "connection",
+                            "present": true,
+                            "value": "Wired"
+                          },
+                          {
+                            "label": "model",
+                            "present": false
+                          },
+                          {
+                            "label": "serial no.",
+                            "present": false
+                          },
+                          {
+                            "label": "software version",
+                            "present": false
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "itemId": 171,
+            "hasName": true,
+            "hasAppLink": false
+          }
+        ]
+      },
+      "status": "captured"
+    }
+  ],
+  "api": {
+    "authenticationEndpoint": "https://oauthaccountmanager.googleapis.com/v1/issuetoken",
+    "foyerEndpoint": "https://googlehomefoyer-pa.googleapis.com",
+    "rpcPrefix": "/google.internal.home.foyer.v1.",
+    "calls": [
+      {
+        "rpc": "StructuresService/GetHomeGraph",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "EnergyService/GetThermostatStatus",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "UsersService/GetUserPreferences",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "EnergyService/GetThermostatStatus",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "UsersService/GetUserPreferences",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "EnergyService/GetThermostatStatus",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "UsersService/GetUserPreferences",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "EnergyService/GetThermostatStatus",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "UsersService/GetUserPreferences",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "EnergyService/GetThermostatStatus",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "UsersService/GetUserPreferences",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "EnergyService/GetThermostatStatus",
+        "status": "completed",
+        "grpcStatus": 0
+      },
+      {
+        "rpc": "UsersService/GetUserPreferences",
+        "status": "completed",
+        "grpcStatus": 0
+      }
+    ]
+  }
+}
